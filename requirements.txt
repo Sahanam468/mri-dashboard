@@ -7,3 +7,5 @@ google-generativeai
 python-dotenv
 matplotlib
 numpy
+huggingface_hub
+opencv-python-headless
