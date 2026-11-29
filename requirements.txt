@@ -7,3 +7,5 @@ matplotlib
 huggingface_hub
 google-genai
 python-dotenv
+reportlab
+qrcode[pil]
